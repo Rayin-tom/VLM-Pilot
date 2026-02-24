@@ -1,0 +1,8 @@
+# Qwen 3.5 397B - 阿里千问旗舰模型
+name: "Qwen 3.5 397B"
+provider: dashscope
+model_id: "qwen3.5-397b-a17b"
+thinking: true
+thinking_params:
+  enable_thinking: true
+notes: "百炼平台 OpenAI 兼容 Chat Completions。397B MoE 旗舰模型。"

@@ -1,0 +1,8 @@
+# Qwen 3.5 122B - 阿里千问中大型模型
+name: "Qwen 3.5 122B"
+provider: dashscope
+model_id: "qwen3.5-122b-a10b"
+thinking: true
+thinking_params:
+  enable_thinking: true
+notes: "百炼平台 OpenAI 兼容 Chat Completions。122B MoE 模型。"

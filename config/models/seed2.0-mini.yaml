@@ -1,0 +1,9 @@
+# Doubao Seed 2.0 Mini - 轻量验证模型
+name: "Doubao Seed 2.0 Mini"
+provider: ark
+model_id: "doubao-seed-2-0-mini-260215"
+thinking: false
+thinking_params:
+  thinking:
+    type: enabled
+notes: "推荐用于 verifier 角色。不开 thinking，用于快速单步验证。"

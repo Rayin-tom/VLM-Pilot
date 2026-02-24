@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv/
+venv/
+
+# Runtime data (ignore contents but keep directory structure)
+data/db/*
+data/logs/*
+data/screenshots/*
+data/graph_screenshots/*
+data/chroma/*
+data/knowledge/*
+!data/**/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+
+# Internal
+CLAUDE.md
+from/
+
+# Worktrees
+.worktrees/
+
+# Keep directory structure
+!**/.gitkeep

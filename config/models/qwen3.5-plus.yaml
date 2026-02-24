@@ -1,0 +1,8 @@
+# Qwen 3.5 Plus - 阿里千问备用模型
+name: "Qwen 3.5 Plus"
+provider: dashscope
+model_id: "qwen3.5-plus"
+thinking: true
+thinking_params:
+  enable_thinking: true
+notes: "百炼平台 OpenAI 兼容 Chat Completions。可替代任意角色。"

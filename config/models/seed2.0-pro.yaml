@@ -1,0 +1,9 @@
+# Doubao Seed 2.0 Pro - 高能力推理模型
+name: "Doubao Seed 2.0 Pro"
+provider: ark
+model_id: "doubao-seed-2-0-pro-260215"
+thinking: false
+thinking_params:
+  thinking:
+    type: enabled
+notes: "推荐用于 thinker 角色。高能力推理，适合知识提取和复杂分析。"

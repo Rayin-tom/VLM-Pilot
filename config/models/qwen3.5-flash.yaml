@@ -1,0 +1,8 @@
+# Qwen 3.5 Flash - 阿里千问轻量模型
+name: "Qwen 3.5 Flash"
+provider: dashscope
+model_id: "qwen3.5-flash"
+thinking: true
+thinking_params:
+  enable_thinking: true
+notes: "百炼平台 OpenAI 兼容 Chat Completions。低成本高速推理。"

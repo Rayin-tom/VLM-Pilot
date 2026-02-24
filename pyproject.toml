@@ -1,0 +1,16 @@
+[project]
+name = "vlm-pilot"
+version = "0.1.0"
+description = "VLM驱动的GUI自动化Agent框架"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

@@ -1,0 +1,9 @@
+# Doubao Seed 2.0 Lite - 轻量快速模型
+name: "Doubao Seed 2.0 Lite"
+provider: ark
+model_id: "<your-ark-endpoint-id>"       # 替换为你的 ARK 端点 ID
+thinking: true
+thinking_params:
+  thinking:
+    type: enabled
+notes: "推荐用于 planner 角色。轻量快速，适合高频规划和定位任务。"

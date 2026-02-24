@@ -1,0 +1,8 @@
+# Qwen 3.5 35B - 阿里千问中型模型
+name: "Qwen 3.5 35B"
+provider: dashscope
+model_id: "qwen3.5-35b-a3b"
+thinking: true
+thinking_params:
+  enable_thinking: true
+notes: "百炼平台 OpenAI 兼容 Chat Completions。35B MoE 模型。"

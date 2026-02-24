@@ -1,0 +1,40 @@
+# VLM-Pilot 全局配置
+
+vlm:
+  max_retries: 5
+  timeout: 120
+
+  # --- API 提供商 ---
+  providers:
+    ark:                                            # 火山引擎 ARK
+      api_base: "${VLM_API_BASE}"
+      api_key: "${VLM_API_KEY}"
+    dashscope:                                      # 阿里云百炼 (千问)
+      api_base: "${DASHSCOPE_API_BASE}"
+      api_key: "${DASHSCOPE_API_KEY}"
+
+  # --- 角色 → 模型卡片 ---
+  # 值 = config/models/ 下的 yaml 文件名（不含 .yaml）
+  # 切换模型只需改这里，如: planner: qwen3.5-35b
+  planner: seed2.0-lite                              # 计划模型（推荐默认值）
+  thinker: seed2.0-pro                              # 思考学习模型
+  verifier: seed2.0-mini                            # 验证模型
+
+device:
+  action_delay: 3                   # 每步操作后等待秒数（等界面响应）
+  type: "mumu"                      # 模拟器类型
+  adb_host: "127.0.0.1"
+  adb_port: 16384
+  screen_width: 1080               # 仅作回退默认值，实际由ADB自动检测
+  screen_height: 1920              # 仅作回退默认值，实际由ADB自动检测
+  screenshot_interval: 0.5
+
+memory:
+  core_max_tokens: 2000
+  recall_max_items: 50
+
+features:
+  screenshot_compression: true  # JPEG compressed screenshots
+  screenshot_max_width: 720     # Max screenshot width (downscale if larger)
+  screenshot_quality: 60        # JPEG quality (1-100)
+  code_level_graph_search: true # Code-level pre-search before VLM call
